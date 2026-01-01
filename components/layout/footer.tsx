@@ -90,7 +90,7 @@ export function Footer() {
         </div>
 
         <div className="mt-12 pt-8 border-t border-border text-center text-sm text-text-tertiary">
-          <p>&copy; 2024 VulpesVortex. Todos os direitos reservados.</p>
+          <p>&copy; {new Date().getFullYear()} VulpesVortex. Todos os direitos reservados.</p>
         </div>
       </div>
     </footer>
